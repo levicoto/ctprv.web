@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" data-title-en="Mirages in the Age of Machines and Intelligence — Levi Coto" data-title-es="Ilusiones en la era de la inteligencia y las máquinas — Levi Coto" data-desc-en="Mirages in the Age of Machines and Intelligence" data-desc-es="Ilusiones en la era de la inteligencia y las máquinas">
+<html lang="en" data-title-en="Mirages in the Age of Machines and Intelligence — Levi Coto" data-title-es="Ilusiones en la era de la inteligencia y las máquinas — Levi Coto" data-desc-en="Delegating thought to machines can create the illusion of thinking. Understanding the path still decides the outcome." data-desc-es="Delegar el pensamiento en las máquinas puede crear la ilusión de pensar. Entender el camino sigue decidiendo el resultado.">
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -7,13 +7,26 @@
     <meta name="color-scheme" content="dark">
     <meta name="format-detection" content="telephone=no">
     <title>Mirages in the Age of Machines and Intelligence — Levi Coto</title>
-    <meta name="description" content="Mirages in the Age of Machines and Intelligence">
+    <meta name="description" content="Delegating thought to machines can create the illusion of thinking. Understanding the path still decides the outcome.">
     <link rel="canonical" href="https://coto.lat/essays/mirages.html">
+    <meta property="og:site_name" content="Leví Coto">
     <meta property="og:title" content="Mirages in the Age of Machines and Intelligence — Levi Coto">
-    <meta property="og:description" content="Mirages in the Age of Machines and Intelligence">
-    <meta property="og:type" content="website">
+    <meta property="og:description" content="Delegating thought to machines can create the illusion of thinking. Understanding the path still decides the outcome.">
+    <meta property="og:type" content="article">
     <meta property="og:url" content="https://coto.lat/essays/mirages.html">
-    <meta property="og:locale" content="en">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:image" content="https://coto.lat/assets/levi-coto.jpg">
+    <meta property="og:image:alt" content="Portrait of Leví Coto">
+    <meta property="og:image:width" content="960">
+    <meta property="og:image:height" content="960">
+    <meta property="article:published_time" content="2026-04-08">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:site" content="@levicoto">
+    <meta name="twitter:creator" content="@levicoto">
+    <meta name="twitter:title" content="Mirages in the Age of Machines and Intelligence — Levi Coto">
+    <meta name="twitter:description" content="Delegating thought to machines can create the illusion of thinking. Understanding the path still decides the outcome.">
+    <meta name="twitter:image" content="https://coto.lat/assets/levi-coto.jpg">
+    <meta name="twitter:image:alt" content="Portrait of Leví Coto">
     <link rel="icon" href="../favicon.svg" type="image/svg+xml">
     <link rel="preload" href="../fonts/inter-latin-400.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="../fonts/inter-latin-500.woff2" as="font" type="font/woff2" crossorigin>
@@ -35,9 +48,36 @@
         var title = root.getAttribute(lang === "es" ? "data-title-es" : "data-title-en");
         var desc = root.getAttribute(lang === "es" ? "data-desc-es" : "data-desc-en");
         if (title) document.title = title;
-        var meta = document.querySelector('meta[name="description"]');
-        if (meta && desc) meta.setAttribute("content", desc);
+        var metaPairs = [
+          ['meta[name="description"]', desc],
+          ['meta[property="og:title"]', title],
+          ['meta[property="og:description"]', desc],
+          ['meta[property="og:locale"]', lang === "es" ? "es_SV" : "en_US"],
+          ['meta[name="twitter:title"]', title],
+          ['meta[name="twitter:description"]', desc]
+        ];
+        for (var i = 0; i < metaPairs.length; i++) {
+          var node = document.querySelector(metaPairs[i][0]);
+          if (node && metaPairs[i][1]) node.setAttribute("content", metaPairs[i][1]);
+        }
       })();
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "headline": "Mirages in the Age of Machines and Intelligence",
+        "description": "Delegating thought to machines can create the illusion of thinking. Understanding the path still decides the outcome.",
+        "datePublished": "2026-04-08",
+        "url": "https://coto.lat/essays/mirages.html",
+        "image": "https://coto.lat/assets/levi-coto.jpg",
+        "author": {
+          "@type": "Person",
+          "@id": "https://coto.lat/#person",
+          "name": "Leví Coto",
+          "url": "https://coto.lat/"
+        }
+      }
     </script>
   </head>
   <body>
