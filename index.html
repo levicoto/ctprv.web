@@ -1,19 +1,31 @@
 <!DOCTYPE html>
-<html lang="en" data-title-en="Levi Coto" data-title-es="Levi Coto" data-desc-en="Incompressible. Tech, History &amp; Philosophy." data-desc-es="Incompressible. Tecnología, Historia y Filosofía.">
+<html lang="en" data-title-en="Leví Coto · Cybersecurity &amp; Cloud Security" data-title-es="Leví Coto · Ciberseguridad y seguridad cloud" data-desc-en="Leví Coto is a cybersecurity professional in El Salvador focused on cloud security and protecting digital systems and transactions. He brings nearly 5 years of experience in fraud prevention and digital payments, supported by data analysis." data-desc-es="Leví Coto es profesional de ciberseguridad en El Salvador, enfocado en seguridad cloud y en la protección de sistemas y transacciones digitales. Trae casi 5 años de experiencia en prevención de fraude y medios de pago, apoyado en análisis de datos.">
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#000000">
     <meta name="color-scheme" content="dark">
     <meta name="format-detection" content="telephone=no">
-    <title>Levi Coto</title>
-    <meta name="description" content="Incompressible. Tech, History &amp; Philosophy.">
+    <title>Leví Coto · Cybersecurity &amp; Cloud Security</title>
+    <meta name="description" content="Leví Coto is a cybersecurity professional in El Salvador focused on cloud security and protecting digital systems and transactions. He brings nearly 5 years of experience in fraud prevention and digital payments, supported by data analysis.">
     <link rel="canonical" href="https://coto.lat/">
-    <meta property="og:title" content="Levi Coto">
-    <meta property="og:description" content="Incompressible. Tech, History &amp; Philosophy.">
+    <meta property="og:site_name" content="Leví Coto">
+    <meta property="og:title" content="Leví Coto · Cybersecurity &amp; Cloud Security">
+    <meta property="og:description" content="Leví Coto is a cybersecurity professional in El Salvador focused on cloud security and protecting digital systems and transactions. He brings nearly 5 years of experience in fraud prevention and digital payments, supported by data analysis.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://coto.lat/">
-    <meta property="og:locale" content="en">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:image" content="https://coto.lat/assets/levi-coto.jpg">
+    <meta property="og:image:alt" content="Portrait of Leví Coto">
+    <meta property="og:image:width" content="960">
+    <meta property="og:image:height" content="960">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:site" content="@levicoto">
+    <meta name="twitter:creator" content="@levicoto">
+    <meta name="twitter:title" content="Leví Coto · Cybersecurity &amp; Cloud Security">
+    <meta name="twitter:description" content="Leví Coto is a cybersecurity professional in El Salvador focused on cloud security and protecting digital systems and transactions. He brings nearly 5 years of experience in fraud prevention and digital payments, supported by data analysis.">
+    <meta name="twitter:image" content="https://coto.lat/assets/levi-coto.jpg">
+    <meta name="twitter:image:alt" content="Portrait of Leví Coto">
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
     <link rel="preload" href="fonts/inter-latin-400.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="fonts/inter-latin-500.woff2" as="font" type="font/woff2" crossorigin>
@@ -35,12 +47,52 @@
         var title = root.getAttribute(lang === "es" ? "data-title-es" : "data-title-en");
         var desc = root.getAttribute(lang === "es" ? "data-desc-es" : "data-desc-en");
         if (title) document.title = title;
-        var meta = document.querySelector('meta[name="description"]');
-        if (meta && desc) meta.setAttribute("content", desc);
+        var metaPairs = [
+          ['meta[name="description"]', desc],
+          ['meta[property="og:title"]', title],
+          ['meta[property="og:description"]', desc],
+          ['meta[property="og:locale"]', lang === "es" ? "es_SV" : "en_US"],
+          ['meta[name="twitter:title"]', title],
+          ['meta[name="twitter:description"]', desc]
+        ];
+        for (var i = 0; i < metaPairs.length; i++) {
+          var node = document.querySelector(metaPairs[i][0]);
+          if (node && metaPairs[i][1]) node.setAttribute("content", metaPairs[i][1]);
+        }
       })();
     </script>
     <script type="application/ld+json">
-      {"@context":"https://schema.org","@type":"Person","name":"Levi Coto","url":"https://coto.lat/","sameAs":"https://www.tiktok.com/@levicoto"}
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "@id": "https://coto.lat/#person",
+        "name": "Leví Coto",
+        "alternateName": "Levi Coto",
+        "url": "https://coto.lat/",
+        "image": "https://coto.lat/assets/levi-coto.jpg",
+        "jobTitle": "Cybersecurity & Cloud Security Professional",
+        "description": "Leví Coto is a cybersecurity professional in El Salvador focused on cloud security and protecting digital systems and transactions. He brings nearly 5 years of experience in fraud prevention and digital payments, supported by data analysis.",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "San Salvador",
+          "addressCountry": "SV"
+        },
+        "knowsAbout": [
+          "Cybersecurity",
+          "Cloud Security",
+          "Fraud Prevention",
+          "Payment Security",
+          "Digital Payments",
+          "Data Analysis"
+        ],
+        "sameAs": [
+          "https://www.linkedin.com/in/lev%C3%ADcoto",
+          "https://x.com/levicoto",
+          "https://www.tiktok.com/@levicoto",
+          "https://secure.coto.lat",
+          "https://studio.coto.lat"
+        ]
+      }
     </script>
   </head>
   <body>
@@ -60,9 +112,13 @@
           <h1 class="word">Incompressible</h1>
           <p class="tagline lang-en">Tech, History &amp; Philosophy</p>
           <p class="tagline lang-es">Tecnología, Historia y Filosofía</p>
-          <a class="social" href="https://www.tiktok.com/@levicoto">TikTok @levicoto</a>
-          <a class="social" href="https://secure.coto.lat"><span class="lang-en">Personal security</span><span class="lang-es">Seguridad personal</span></a>
-          <a class="social" href="https://studio.coto.lat"><span class="lang-en">Coto Studio — technical advisory</span><span class="lang-es">Coto Studio — asesoría técnica</span></a>
+          <p class="bio lang-en" lang="en">Leví Coto is a cybersecurity professional in El Salvador focused on cloud security and protecting digital systems and transactions. He brings nearly 5 years of experience in fraud prevention and digital payments, supported by data analysis.</p>
+          <p class="bio lang-es" lang="es">Leví Coto es profesional de ciberseguridad en El Salvador, enfocado en seguridad cloud y en la protección de sistemas y transacciones digitales. Trae casi 5 años de experiencia en prevención de fraude y medios de pago, apoyado en análisis de datos.</p>
+          <a class="social" href="https://www.linkedin.com/in/lev%C3%ADcoto" rel="me"><svg class="social-icon" viewBox="3.2 3.2 17.4 17.4" aria-hidden="true" focusable="false"><path fill="currentColor" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452z"/></svg><span class="social-label">LinkedIn</span></a>
+          <a class="social" href="https://x.com/levicoto" rel="me">X @levicoto</a>
+          <a class="social" href="https://www.tiktok.com/@levicoto" rel="me">TikTok @levicoto</a>
+          <a class="social" href="https://secure.coto.lat" rel="me"><span class="lang-en">Personal security</span><span class="lang-es">Seguridad personal</span></a>
+          <a class="social" href="https://studio.coto.lat" rel="me"><span class="lang-en">Coto Studio — technical advisory</span><span class="lang-es">Coto Studio — asesoría técnica</span></a>
         </div>
         <!-- Portrait slot. The page uses the black-and-white crop.
              Swap in assets/levi-coto-color.jpg to use the same crop in color. -->

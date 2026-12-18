@@ -1,0 +1,34 @@
+# Leví Coto
+
+> Leví Coto is a cybersecurity professional in El Salvador focused on cloud security and protecting digital systems and transactions. He brings nearly 5 years of experience in fraud prevention and digital payments, supported by data analysis.
+
+Leví Coto es profesional de ciberseguridad en El Salvador, enfocado en seguridad cloud y en la protección de sistemas y transacciones digitales. Trae casi 5 años de experiencia en prevención de fraude y medios de pago, apoyado en análisis de datos.
+
+Job title: Cybersecurity & Cloud Security Professional.
+
+Location: San Salvador, El Salvador.
+
+Focus areas:
+
+- Cybersecurity
+- Cloud Security
+- Fraud Prevention
+- Payment Security
+- Digital Payments
+- Data Analysis
+
+## Links
+
+- [Website](https://coto.lat/): Personal site
+- [LinkedIn](https://www.linkedin.com/in/lev%C3%ADcoto): Leví Coto
+- [X](https://x.com/levicoto): @levicoto
+- [TikTok](https://www.tiktok.com/@levicoto): @levicoto
+- [secure.coto.lat](https://secure.coto.lat): Personal security
+- [studio.coto.lat](https://studio.coto.lat): Coto Studio — technical advisory
+
+## Essays
+
+- [The Thinking Trap](https://coto.lat/essays/thinking-trap.html): 2026-04-09. La Trampa del Pensamiento.
+- [Mirages in the Age of Machines and Intelligence](https://coto.lat/essays/mirages.html): 2026-04-08. Ilusiones en la era de la inteligencia y las máquinas.
+- [The Risks of Artificial Intelligence](https://coto.lat/essays/ai-risks.html): 2026-04. Los riesgos de la inteligencia artificial.
+- [Graph LLMs Against Fraud](https://coto.lat/essays/graph-llms.html): 2025. Graph LLMs contra el fraude.
