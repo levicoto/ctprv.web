@@ -278,6 +278,28 @@ html[data-lang="es"] .lang-switch [data-set-lang="es"] {
   margin-top: 0.7rem;
 }
 
+.social-icon {
+  display: inline-block;
+  width: 0.85em;
+  height: 0.85em;
+  margin-right: 0.42em;
+  vertical-align: -0.1em;
+}
+
+.social:hover .social-label,
+.social:focus-visible .social-label {
+  text-decoration: underline;
+  text-decoration-color: var(--blue);
+  text-underline-offset: 0.22em;
+  text-decoration-thickness: 1px;
+}
+
+.social:has(.social-icon),
+.social:hover:has(.social-icon),
+.social:focus-visible:has(.social-icon) {
+  text-decoration: none;
+}
+
 .social:hover,
 .social:focus-visible,
 .back:hover,
