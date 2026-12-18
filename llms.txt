@@ -1,19 +1,20 @@
 # Leví Coto
 
-> Leví Coto is a payment security and fraud prevention specialist in El Salvador, with nearly 5 years protecting digital transactions. His focus is cybersecurity applied to fraud, finance, and cloud environments, supported by data analysis.
+> Leví Coto is a cybersecurity professional in El Salvador focused on cloud security and protecting digital systems and transactions. He brings nearly 5 years of experience in fraud prevention and digital payments, supported by data analysis.
 
-Leví Coto es especialista en seguridad de medios de pago y prevención de fraude en El Salvador, con casi 5 años protegiendo transacciones digitales. Su enfoque es la ciberseguridad aplicada a fraude, finanzas y entornos cloud, apoyado en análisis de datos.
+Leví Coto es profesional de ciberseguridad en El Salvador, enfocado en seguridad cloud y en la protección de sistemas y transacciones digitales. Trae casi 5 años de experiencia en prevención de fraude y medios de pago, apoyado en análisis de datos.
 
-Job title: Payment Security & Fraud Prevention Specialist.
+Job title: Cybersecurity & Cloud Security Professional.
 
 Location: San Salvador, El Salvador.
 
 Focus areas:
 
-- Payment Security
-- Fraud Prevention
 - Cybersecurity
 - Cloud Security
+- Fraud Prevention
+- Payment Security
+- Digital Payments
 - Data Analysis
 
 ## Links
